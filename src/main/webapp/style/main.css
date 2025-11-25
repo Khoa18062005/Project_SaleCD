@@ -1,0 +1,25 @@
+/* style/main.css */
+
+/* Font + layout cơ bản */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 11pt;
+}
+
+/* Giữ màu teal cho h1 nếu muốn */
+h1 {
+    color: teal;
+}
+
+/* Custom cho input text nếu sau này dùng form riêng */
+input[type="text"], input[type="email"] {
+    width: 15em;
+    margin-left: 0.5em;
+}
+
+/* Bạn có thể bỏ border table gốc nếu dùng Tailwind */
+/*
+table, th, td {
+    border: solid 1px black;
+}
+*/
